@@ -312,7 +312,7 @@ export const resumeConfig: ResumeConfig = {
       company: { en: 'ENEDIS', fr: 'ENEDIS' },
       role: { en: 'Data collection intern', fr: 'Stagiaire collecte de données' },
       type: { en: 'Internship', fr: 'Stage' },
-      period: { en: 'January 2023', fr: 'janvier 2023' },
+      period: { en: 'January 2023', fr: 'janvier 2023' }, // TODO ! du 03/01/2023 au 27/01/2023.
       description: {
         en: 'Collection and input of data from geolocated imagery.',
         fr: 'Collecte et saisie de données à partir d\'imagerie géolocalisée.',
@@ -392,7 +392,8 @@ export const resumeConfig: ResumeConfig = {
         // - scripting et scheduling de tâches automatisées
         // - veille et troubleshooting en cas de besoin
       },
-      techs: ['Docker', 'Bash', 'Linux'], // how to mention ssh ; services ; scripting ; Ubuntu ; ngrok/pinggy ; firewall configuration ?
+      techs: ['Docker', 'Bash', 'Linux'], // TODO ! Linux server, actually..
+      // how to mention ssh ; services ; scripting ; Ubuntu ; ngrok/pinggy ; firewall configuration ?
       // url: 'https://weather-app.example.com',
       // github: 'https://github.com/janedoe/weather-app',
     },
